@@ -1,0 +1,15 @@
+{
+  "name": "fullstack-react-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple, professional React + Express blog application with full CRUD integration",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test:api": "node backend/test-api.js"
+  }
+}
+
